@@ -129,7 +129,7 @@
 <h1 align="center">
   <a href="https://github.com/Dreamerol/CARDFOLIO"
      title="RESUME, CARDFOLIO • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
-    <b>𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 • SOFTWARE ENGINEERING ∫ DATA SCIENCE ∫ APPLIED AI/ML</b>
+    <b>SOFTWARE ENGINEERING ∫ DATA SCIENCE ∫ APPLIED AI/ML</b>
   </a>
 </h1>
 
