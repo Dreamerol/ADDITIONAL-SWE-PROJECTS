@@ -208,6 +208,19 @@
 
 ## 💻 𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦
 
+
+
+
+  
+  
+### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
+
+- Developed a Python application for automated GitHub fork management and synchronization
+- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
+- Designed an interactive web dashboard and CLI for repository management and synchronization
+- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
+
+  
   
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
@@ -259,14 +272,7 @@
 - Built student, teacher, admin, and course management workflows with enrollment support
 - Applied STL, custom data structures, and interactive menu-driven operations
 
-  
-  
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
-- Developed a Python application for automated GitHub fork management and synchronization
-- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
-- Designed an interactive web dashboard and CLI for repository management and synchronization
-- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
 
 
