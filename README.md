@@ -207,8 +207,9 @@
 ## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
 
 
-  
-  
+
+
+ 
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
 - Developed a Python application for automated GitHub fork management and synchronization
@@ -217,24 +218,14 @@
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
   
-  
+
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
 - Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa)
   <br>with cleaning and EDA;recurrence rates 60.4%, 46.9%, and 47.4% respectively.
 - Built and compared Random Forest, Logistic Regression, and Neural Network models, validated
   <br>with cross-validation and accuracy, precision, recall, and AUC.
-
-
-
-### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure & API Integration
-
-- Designed backend integration system using API-driven architecture
-- Implemented modular service communication layer for distributed systems
-- Focused on scalable backend design and maintainable system structure
-- Worked with event-driven and data synchronization workflows
-
-
+  
 
 ### 📚 [𝗗𝗝𝗔𝗡𝗚𝗢 𝗪𝗘𝗕 𝗔𝗣𝗣](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO) · Python, Django, SQLite, HTML, CSS, JavaScript
 
@@ -270,6 +261,14 @@
 
 
 
+### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure & API Integration
+
+- Designed backend integration system using API-driven architecture
+- Implemented modular service communication layer for distributed systems
+- Focused on scalable backend design and maintainable system structure
+- Worked with event-driven and data synchronization workflows
+
+  
 
 
   
