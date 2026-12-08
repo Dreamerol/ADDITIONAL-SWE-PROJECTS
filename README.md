@@ -231,7 +231,7 @@
 - Designed database models, Django views, URL routing, and dynamic template rendering.
 - Integrated SQLite, Django ORM, Django Admin, and responsive frontend interfaces.
 
-### 🚚 [𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬 𝗗𝗔𝗧𝗔 𝗠𝗢𝗗𝗘𝗟 • 𝗦𝗤𝗟 𝗟𝗢𝗚𝗜𝗦𝗧𝗜𝗖𝗦 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM) · SQL, MySQL, Relational Database Design
+### 🚚 [𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬 𝗦𝗤𝗟 𝗟𝗢𝗚𝗜𝗦𝗧𝗜𝗖𝗦 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM) · SQL, MySQL, Relational Database Design
 
 - Designed a relational database for delivery and logistics management.
 - Created normalized tables with primary keys, foreign keys, and constraints.
