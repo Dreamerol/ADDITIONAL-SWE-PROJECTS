@@ -204,12 +204,13 @@
 
 
 
-## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
 
 
-  ## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
+
+## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
 
 ## 💻 𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 & 𝗗𝗔𝗧𝗔 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦
+
 
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
@@ -217,6 +218,7 @@
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows.
 - Designed an interactive web dashboard and CLI for repository management and synchronization.
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests.
+  
 
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝗦](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure, API Integration
 
@@ -224,6 +226,7 @@
 - Implemented modular service communication for distributed systems.
 - Focused on scalable backend design and maintainable system structure.
 - Worked with event-driven and data synchronization workflows.
+  
 
 ### 📚 [𝗗𝗝𝗔𝗡𝗚𝗢 𝗪𝗘𝗕 𝗔𝗣𝗣](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO) · Python, Django, SQLite, HTML, CSS, JavaScript
 
