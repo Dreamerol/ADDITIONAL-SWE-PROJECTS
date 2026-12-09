@@ -284,6 +284,14 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
+
+- Built an end-to-end machine learning pipeline for profit forecasting and trend analysis.
+- Conducted exploratory data analysis, feature engineering, and preprocessing.
+- Implemented regression, decision trees, and time-series models.
+
+
+
 
 
 <br>
