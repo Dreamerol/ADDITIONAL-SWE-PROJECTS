@@ -172,11 +172,10 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
 <div align="left">
 
 <div align="left">
+
 
 
 
@@ -311,9 +310,49 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+<br>
+
+
+
+## 📚 𝗘𝗗𝗨𝗖𝗔𝗧𝗜𝗢𝗡
+
+**[Faculty of Mathematics and Informatics (FMI), Sofia University "St. Kliment Ohridski"](https://www.uni-sofia.bg)**  
+Bachelor’s degree in Software Engineering | Oct 2024 – Present
+
+**Sofia Mathematical High School: SMG (СМГ)** | 2019 – 2024 | GPA: 5.99 / 6.00  
+
+
+<br>
+
+
+## 🏅 𝗖𝗘𝗥𝗧𝗜𝗙𝗜𝗖𝗔𝗧𝗜𝗢𝗡𝗦 & 𝗖𝗢𝗨𝗥𝗦𝗘𝗦
+
+- 📊 **Data Science** — SoftUni
+- 🧮 **Mathematical Concepts for Developers** — SoftUni
+- 🐍 **Python** *(Fundamentals, Advanced, OOP, Web, Frameworks)* — SoftUni
+  
+
+<br>
+
+
+## 🏆 𝗔𝗪𝗔𝗥𝗗𝗦 & 𝗛𝗢𝗡𝗢𝗥𝗦
+
+- 🌟 **Paysafe Academic Scholarship** — Award Recipient (2026)
+- 🥇 **FMI National Mathematics Competition** — Laureate: Exam-free admission to FMI (2024)
+- 🏅 **[GitScore GitHub Global Leaderboard](https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol) – Ranked #2 globally on 08.Dec.2026 (S+, 930/1000)**
+
+
+
+
+</div>
+
+</div>
+
+
 
 
 ---
+
 
 
 
