@@ -315,6 +315,10 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+
+
+
+
 ---
 
 
@@ -322,7 +326,10 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br>
+
+<br><br>
+
+
 
 
 
@@ -345,8 +352,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 <p style="font-size:10px; line-height:1.6; letter-spacing:0.2px;">
 
 
-
-Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Applied Machine Learning • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • LLMs • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol
+Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Applied AI • Applied Machine Learning • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • LLMs • RAG • NLP • Information Retrieval • Vector Embeddings • Semantic Search • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol
 </p>
 
 <p style="font-size:10px; opacity:0.7;">
@@ -367,6 +373,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+
 <br><br><br>
 
 
@@ -376,14 +383,12 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<div align="center">
-
-<h1>
-⚛️  <a
-  href="https://github.com/Dreamerol/AI-STUDIO"
-  title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢 - 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</h1>
-
-</div>
+<h1 align="center">
+  🌙 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC/"
+     title="GitHub Fork Synchronization Center — DREAMEROL SYNC">
+    <b>𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖</b>
+  </a>
+</h1>
 
 
 
@@ -398,12 +403,11 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
 <div align="center">
 
-<a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/">
-  <img 
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-COMPUTER%20VISION.png"
+<a href="https://github.com/Dreamerol/DREAMEROL-SYNC/">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/6d45e7b97a5c3d6998972fa5f414f7191059ee83/Mihaela%20Koseva-Dreamerol%20Sync-AI.jpg"
     width="100%"
     alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
   />
@@ -419,10 +423,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-
-<br><br><br><br>
-
+<br><br><br>
 
 
 
@@ -480,16 +481,4 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 
 
-
-
-
 <br><br><br>
-
-
-
-
-
-
-  
-
-
