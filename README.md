@@ -393,7 +393,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/AI-STUDIO">
+<a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-COMPUTER%20VISION.png"
     width="100%"
