@@ -167,6 +167,7 @@
 - Automated model-configuration updates through gain-based interpolation while preserving device parameters, and integrated model-weight averaging into the internal evaluation system.
 - Developed a model-weight comparison utility using Relative Error and Euclidean Distance to validate model updates.
 - Analyzed RGB, White Balance (WB), and DP statistics on embedded AI platforms, including Qualcomm-based devices and Rubik Pi.
+  
 
  <br>
 
