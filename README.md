@@ -357,10 +357,10 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
+
+
+
 <h2 align="center">⭐ Explore repos & star what you find interesting</h2>
-
-
-
 
 
 
