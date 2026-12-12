@@ -156,50 +156,6 @@
 
 
 
-## 📝 𝗦𝗨𝗠𝗠𝗔𝗥𝗬
-
-**𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 (МИХАЕЛА КОСЕВА) is an Applied AI / Machine Learning engineer (BSc Software Engineering, Sofia University) with hands-on experience in deep learning and computer vision: building neural networks from scratch, training and evaluating CNN/RNN models in PyTorch, and implementing classical and modern CV pipelines (optical flow, U-Net depth estimation, Vision Transformers). AI/deep-learning experience at MM Solutions; Paysafe Academic Scholarship recipient and FMI mathematics olympiad laureate. Focused on Applied Machine Learning, Data Science, neural networks, predictive analytics, statistical modeling, Data Systems & APIs, and data-driven engineering for real-world applications.**
-
-
-<br>
-
-
-
-## 💼 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗘
-
-
-<br>
-
-
-⚛️ **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
-
-- Implemented and evaluated computer vision and deep learning pipelines in PyTorch, including optical flow, object detection, CNN architectures (U-Net), and RNNs.
-- Trained and benchmarked denoising and depth models across datasets; performed hyperparameter tuning and image-quality analysis (sharpness, brightness, contrast).
-- Developed Python automation tools for data retrieval, embedded-device control, test execution, log extraction, and result analysis, reducing manual testing effort.
-- Automated model-configuration updates through gain-based interpolation while preserving device parameters, and integrated model-weight averaging into the internal evaluation system.
-- Developed a model-weight comparison utility using Relative Error and Euclidean Distance to validate updates.
-- Analyzed RGB, White Balance (WB), and DP statistics on embedded AI platforms, including Qualcomm-based devices and Rubik Pi.
-  
-
- <br>
-
-
-💻 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms & System Integration Team | Sep 2025 - Feb 2026
-
-
-- Engineered backend services and data-processing components using **Java** and **Clojure**, contributing to scalable platform architecture.
-- Implemented **REST API integrations** enabling inter-service communication, data exchange, and synchronization across distributed systems.
-- Designed modular software components following **Clean Architecture**, separation of concerns, and reusable design principles.
-- Contributed to distributed data-processing workflows, focusing on **system integration, processing efficiency, and service reliability**.
-- Investigated backend issues through systematic debugging and root-cause analysis, supporting system stability and maintainability.
-- Applied **Agile/Scrum** practices, contributing to code reviews, Git workflows, and software delivery.
-
-
-
-<br>
-
-
-
 
 ## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
 
