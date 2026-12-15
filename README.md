@@ -163,7 +163,7 @@
 ## 💻 𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 & 𝗗𝗔𝗧𝗔 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦
 
 
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖 - 𝗚𝗜𝗧𝗛𝗨𝗕 𝗦𝗬𝗡𝗖 𝗧𝗢𝗢𝗟](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
+### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖 - 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗨𝗧𝗢𝗠𝗔𝗧𝗜𝗢𝗡 𝗔𝗣𝗣](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
 - Developed a Python application for automated GitHub fork management and synchronization.
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows.
