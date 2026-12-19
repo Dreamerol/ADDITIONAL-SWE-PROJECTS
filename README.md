@@ -139,16 +139,6 @@
 
 
 
-<div align="center">
-
-  <h2>∫ Data → Systems</h2>
-
-</div>
-
-
-
-
-
 
 
 <br>
